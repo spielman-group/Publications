@@ -29,7 +29,8 @@ def upload(pdf,key,tag,title,manifest):
     release=next((r for page in pages for r in page if r['tag_name']==tag),None)
     if release is None:
         gh('release','create',tag,'--repo',REPO,'--draft','--title',title,'--notes','Published-paper PDFs. See PaperPipeline.bib and catalog.json in the repository for citations and verified download information.')
-        release=json.loads(gh('api',f'repos/{REPO}/releases/tags/{tag}'))
+        pages=json.loads(gh('api',f'repos/{REPO}/releases?per_page=100','--paginate','--slurp'))
+        release=next(r for page in pages for r in page if r['tag_name']==tag)
     current=next((a for a in assets(release['id']) if a['name']==name),None)
     if current:
         if current['size']!=pdf.stat().st_size or current.get('digest')!='sha256:'+digest:
@@ -43,7 +44,9 @@ def upload(pdf,key,tag,title,manifest):
         current=next(a for a in assets(release['id']) if a['name']==name)
         if current['size']!=pdf.stat().st_size or current.get('digest')!='sha256:'+digest:
             raise ValueError('Uploaded asset digest or size mismatch')
-    if release['draft']:gh('release','edit',tag,'--repo',REPO,'--draft=false','--latest=false')
+    if release['draft']:
+        gh('release','edit',tag,'--repo',REPO,'--draft=false','--latest=false')
+        current=next(a for a in assets(release['id']) if a['name']==name)
     url=current['browser_download_url'];h=hashlib.sha256();size=0
     with urlopen(url,timeout=120) as r:
         for chunk in iter(lambda:r.read(1024*1024),b''):h.update(chunk);size+=len(chunk)
