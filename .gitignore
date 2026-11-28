@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pdf
+*.PDF
+.credentials.json
+PaperPipeline.toml
+*.tmp
+.DS_Store
