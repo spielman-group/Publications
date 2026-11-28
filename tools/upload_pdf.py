@@ -28,7 +28,7 @@ def upload(pdf,key,tag,title,manifest):
     pages=json.loads(gh('api',f'repos/{REPO}/releases?per_page=100','--paginate','--slurp'))
     release=next((r for page in pages for r in page if r['tag_name']==tag),None)
     if release is None:
-        gh('release','create',tag,'--repo',REPO,'--draft','--title',title,'--notes','Published-paper PDFs. See PaperPipeline.bib and catalog.json in the repository for citations and verified download information.')
+        gh('release','create',tag,'--repo',REPO,'--draft','--title',title,'--notes','Published-paper PDFs. See Publications.bib and catalog.json in the repository for citations and verified download information.')
         pages=json.loads(gh('api',f'repos/{REPO}/releases?per_page=100','--paginate','--slurp'))
         release=next(r for page in pages for r in page if r['tag_name']==tag)
     current=next((a for a in assets(release['id']) if a['name']==name),None)

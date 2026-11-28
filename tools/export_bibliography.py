@@ -36,6 +36,6 @@ def export(source, state_path, output):
 if __name__ == '__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--source',type=Path,required=True);p.add_argument('--state',type=Path,required=True)
-    p.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[1]/'PaperPipeline.bib')
+    p.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[1]/'Publications.bib')
     a=p.parse_args();count,excluded=export(a.source,a.state,a.output)
     print(f'Exported {count} public citations; omitted {len(excluded)} nonpublic entries.')
