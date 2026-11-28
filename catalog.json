@@ -1,1 +1,1425 @@
-{"schema_version":1,"repository":"spielman-group/Publications","papers":{}}
+{
+  "schema_version": 1,
+  "repository": "spielman-group/Publications",
+  "papers": {
+    "Altuntas2021": {
+      "files": [
+        {
+          "filename": "Altuntas2021__Altuntas2021.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Altuntas2021__Altuntas2021.pdf",
+          "sha256": "78e637309d1f0d1340f94d43d58f91ebf350393ab5ecd0d97d7784b3d20a062f",
+          "bytes": 1910167,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Altuntas2023": {
+      "files": [
+        {
+          "filename": "Altuntas2023__Altuntas2023.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Altuntas2023__Altuntas2023.pdf",
+          "sha256": "b704d40fe5f7fca12acc4800a915abac0c5e09fbed7e6ea7beb7ad04e6b183bb",
+          "bytes": 1014266,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Altuntas2023a": {
+      "files": [
+        {
+          "filename": "Altuntas2023a__Altuntas2023a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Altuntas2023a__Altuntas2023a.pdf",
+          "sha256": "6924242dfe38db8da6a9e3d2750769b9980772575c10b5ebab23351fbb48c537",
+          "bytes": 5363713,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Altuntas2023b": {
+      "files": [
+        {
+          "filename": "Altuntas2023b__Altuntas2023b.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Altuntas2023b__Altuntas2023b.pdf",
+          "sha256": "cde4bdb90da85bf3f684bc157d9c014c8a7b1488ae84d3de50700c1a043097a3",
+          "bytes": 1475905,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Altuntas2025": {
+      "files": [
+        {
+          "filename": "Altuntas2025__Altuntas2025.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Altuntas2025__Altuntas2025.pdf",
+          "sha256": "58512d9594cb64bcb568d9fb26ae930530b3a3d716b7cdbea9136d95371e826f",
+          "bytes": 872682,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Anderson2012": {
+      "files": [
+        {
+          "filename": "Anderson2012__Anderson2012.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Anderson2012__Anderson2012.pdf",
+          "sha256": "f70ccb2ed1f8561348f4724c664e60d1188303b7d128b6b382813b9bd634554f",
+          "bytes": 455780,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Anderson2013a": {
+      "files": [
+        {
+          "filename": "Anderson2013a__Anderson2013a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Anderson2013a__Anderson2013a.pdf",
+          "sha256": "cd2367f6e22592c3ad05d02ca9c5f8f73c20690dbef2311ed5430a05c805aeb1",
+          "bytes": 772998,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Anderson2020": {
+      "files": [
+        {
+          "filename": "Anderson2020__Anderson2020.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Anderson2020__Anderson2020.pdf",
+          "sha256": "9e3d8c091d441ff0aeac112587f23c5bb2bc6ad65ec2b9b1dc020e9b1c895182",
+          "bytes": 902852,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Andrijauskas2015": {
+      "files": [
+        {
+          "filename": "Andrijauskas2015__Andrijauskas2015.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Andrijauskas2015__Andrijauskas2015.pdf",
+          "sha256": "25616d2dddc7a7a2174797b256da78474e39f85b39eba8c2232d3bdf3ebb5a34",
+          "bytes": 1276084,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Andrijauskas2018": {
+      "files": [
+        {
+          "filename": "Andrijauskas2018__Andrijauskas2018.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Andrijauskas2018__Andrijauskas2018.pdf",
+          "sha256": "f0db31d5dd2ce05a564226d0ebe6ca0dbc4d583236a36e23f6df18e514178070",
+          "bytes": 1236945,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Anisimovas2016": {
+      "files": [
+        {
+          "filename": "Anisimovas2016__Anisimovas2016.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Anisimovas2016__Anisimovas2016.pdf",
+          "sha256": "19a627cb60af661e5a0effb4df305f4acdb422f47c42f48ea4137d20c23fe92c",
+          "bytes": 1201913,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Aycock2017": {
+      "files": [
+        {
+          "filename": "Aycock2017__Aycock2017.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Aycock2017__Aycock2017.pdf",
+          "sha256": "8652541a476b45adfb9c90ff29b57ea597851e2757a5ddc7fa8f81201d439c20",
+          "bytes": 1650362,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Banik2022": {
+      "files": [
+        {
+          "filename": "Banik2022__Banik2022.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Banik2022__Banik2022.pdf",
+          "sha256": "bdd02a8d26b6c07c85d22fb402e9d3cd3ca55ac91f2e4e90c3d7834df51ce57c",
+          "bytes": 838498,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Beeler2013": {
+      "files": [
+        {
+          "filename": "Beeler2013__Beeler2013.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Beeler2013__Beeler2013.pdf",
+          "sha256": "3222a7b027dc0a5c8e65d7337b0b08412ed5760b2ebd545bec5c50724cc1c70d",
+          "bytes": 483840,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Bell2010": {
+      "files": [
+        {
+          "filename": "Bell2010__Bell2010.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Bell2010__Bell2010.pdf",
+          "sha256": "69c1c2e86ece060d3e7f819533cf5585487218cb774b54623cfc3c76fd379572",
+          "bytes": 420533,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Burba2023": {
+      "files": [
+        {
+          "filename": "Burba2023__Burba2023.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Burba2023__Burba2023.pdf",
+          "sha256": "3b85c9c3cf3f8eb6ca2211a5f52f578b9e6229c7af112f64db43c95b02622e4e",
+          "bytes": 889383,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Burba2025": {
+      "files": [
+        {
+          "filename": "Burba2025__Burba2025.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Burba2025__Burba2025.pdf",
+          "sha256": "df91172573e6afda09e26cfb3265b2b4af74e9b7751df4d9ebdce51d35d2997b",
+          "bytes": 1344144,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Burke2000a": {
+      "files": [
+        {
+          "filename": "Burke2000a__Burke2000a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Burke2000a__Burke2000a.pdf",
+          "sha256": "0389fd442cc0ba707cc6e3b2888d97b08df8c612de5ff62a3a466e625464dbeb",
+          "bytes": 56445,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Campbell2011": {
+      "files": [
+        {
+          "filename": "Campbell2011__Campbell2011.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Campbell2011__Campbell2011.pdf",
+          "sha256": "39e3602cb833d63769fff70921bd93a5231bc7f5028e048e1dcdc57e45413f10",
+          "bytes": 532546,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Campbell2016": {
+      "files": [
+        {
+          "filename": "Campbell2016__Campbell2016.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Campbell2016__Campbell2016.pdf",
+          "sha256": "100f25c126d870b63166f06057a324f47c2ef113a4fb401edc06da559aa50fcf",
+          "bytes": 748371,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Campbell2016a": {
+      "files": [
+        {
+          "filename": "Campbell2016a__Campbell2016a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Campbell2016a__Campbell2016a.pdf",
+          "sha256": "b82bd881ea83bdb0ed030154be4847618d89df5a6dc495dc9cae167fce3ff2e9",
+          "bytes": 1245416,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Celi2014": {
+      "files": [
+        {
+          "filename": "Celi2014__Celi2014.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Celi2014__Celi2014.pdf",
+          "sha256": "b5c6d27255e28fe163fd3a584763610aa3387f1a9a926c18d6cbd2dc66392efc",
+          "bytes": 863703,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Chu2019": {
+      "files": [
+        {
+          "filename": "Chu2019__Chu2019.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Chu2019__Chu2019.pdf",
+          "sha256": "004287cc97fe24336be6f5ca3d67a42fb6064c4306c5e3da434459fd534fec7d",
+          "bytes": 246126,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Cole2019": {
+      "files": [
+        {
+          "filename": "Cole2019__Cole2019.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Cole2019__Cole2019.pdf",
+          "sha256": "045bb4295cd6372de9822d1ba72fda5ebf140428c9b88e441069d29409c8ffab",
+          "bytes": 3272329,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Compton2012": {
+      "files": [
+        {
+          "filename": "Compton2012__Compton2012.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Compton2012__Compton2012.pdf",
+          "sha256": "bc027f577244d62c0fcbe52aacf0f24613ccdef31ba18e379d63e66e2dac1fbd",
+          "bytes": 409706,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Cooper2019": {
+      "files": [
+        {
+          "filename": "Cooper2019__Cooper2019.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Cooper2019__Cooper2019.pdf",
+          "sha256": "85179a52043e3d63568bc7ee7c443c594d2123dfbb83376c03cf099847372553",
+          "bytes": 7264921,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "De2013": {
+      "files": [
+        {
+          "filename": "De2013__De2013.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/De2013__De2013.pdf",
+          "sha256": "49082d5ebad22787107830dae05f2ebb9219b8cb7ed9970cbf797196278b2b8f",
+          "bytes": 1386255,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "De2014": {
+      "files": [
+        {
+          "filename": "De2014__De2014.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/De2014__De2014.pdf",
+          "sha256": "ed48d81795889c310b04736cc86ccc1ffef0f310048a0510708afbd4654b5a29",
+          "bytes": 1368148,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Eckel2018": {
+      "files": [
+        {
+          "filename": "Eckel2018__Eckel2018.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Eckel2018__Eckel2018.pdf",
+          "sha256": "6d2fe620ab7842ec680b515920b50662f814ad1d11ae4f64b1b44aa06d465c90",
+          "bytes": 1235341,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Eisenstein2003": {
+      "files": [
+        {
+          "filename": "Eisenstein2003__Eisenstein2003.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Eisenstein2003__Eisenstein2003.pdf",
+          "sha256": "3082c7342e7ae4482866e8edb4480c989549c5e55a77f6b0bb0596c3b6d2e34d",
+          "bytes": 238146,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Fritsch2020": {
+      "files": [
+        {
+          "filename": "Fritsch2020__Fritsch2020.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Fritsch2020__Fritsch2020.pdf",
+          "sha256": "e56f0439e2a2ac6fa227a3d65a299058f49e8989560c9335c5cccec3d8ca78c5",
+          "bytes": 1316527,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Fritsch2022": {
+      "files": [
+        {
+          "filename": "Fritsch2022__Fritsch2022.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Fritsch2022__Fritsch2022.pdf",
+          "sha256": "6438b7b1132e437d11340dec93e831210344c8a512b4837515ec542007890d67",
+          "bytes": 3741611,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Galitski2013": {
+      "files": [
+        {
+          "filename": "Galitski2013__Galitski2013.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Galitski2013__Galitski2013.pdf",
+          "sha256": "ff89cba2fa05b83d2a72734240b2498eb40cba586de3b28e20888c5ba3bad832",
+          "bytes": 481935,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Galitski2019": {
+      "files": [
+        {
+          "filename": "Galitski2019__Galitski2019.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Galitski2019__Galitski2019.pdf",
+          "sha256": "afceb4285588d057d9c7358b4ce9fec6b7e9797ee6d099dba4b6eda2b69f8e93",
+          "bytes": 499609,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Geng2025": {
+      "files": [
+        {
+          "filename": "Geng2025__Geng2025.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Geng2025__Geng2025.pdf",
+          "sha256": "6fbc55bae0d2d6a9848b9d9cfbd46754ebcf91ed4e5409b7c9b293309f269dd0",
+          "bytes": 1090344,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Geng2025a": {
+      "files": [
+        {
+          "filename": "Geng2025a__Geng2025a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Geng2025a__Geng2025a.pdf",
+          "sha256": "45fe5843a1b7cc35964ad1edae848ac369ba2ee92a7c0f44434f39cb253f19f9",
+          "bytes": 5386458,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Genkina2016": {
+      "files": [
+        {
+          "filename": "Genkina2016__Genkina2016.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Genkina2016__Genkina2016.pdf",
+          "sha256": "199a6ddb76e83bd8754250ec03be7c2429ac757abe99f439a8fc55983057ce6a",
+          "bytes": 4200062,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Genkina2019": {
+      "files": [
+        {
+          "filename": "Genkina2019__Genkina2019.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Genkina2019__Genkina2019.pdf",
+          "sha256": "4135dd3f880f3dc2189ac1759cf30fedce434228cce8be7c4d6dcb4dbebe46a5",
+          "bytes": 1736349,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Goldman2010a": {
+      "files": [
+        {
+          "filename": "Goldman2010a__Goldman2010a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Goldman2010a__Goldman2010a.pdf",
+          "sha256": "bc9174aadbef2055b095bd3eddc412a80d594940c5a9965be2a3685a5eca4a50",
+          "bytes": 651468,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Goldman2013": {
+      "files": [
+        {
+          "filename": "Goldman2013__Goldman2013.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Goldman2013__Goldman2013.pdf",
+          "sha256": "71abb89c7f7b42f033ce7ffcf47b768b35ae5435c955772e90ab00cba22d167b",
+          "bytes": 1569148,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Goldman2013a": {
+      "files": [
+        {
+          "filename": "Goldman2013a__Goldman2013a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Goldman2013a__Goldman2013a.pdf",
+          "sha256": "c04750078ebcf5004ab606871c4bcfca9487fe0c032a2c998684dc1564002601",
+          "bytes": 2617971,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Goldman2014": {
+      "files": [
+        {
+          "filename": "Goldman2014__Goldman2014.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Goldman2014__Goldman2014.pdf",
+          "sha256": "18e34f31dd37590ec5f26ca954f2321073588d2ab9568343c08947c208ac0e99",
+          "bytes": 4101049,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Guo2021": {
+      "files": [
+        {
+          "filename": "Guo2021__Guo2021.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Guo2021__Guo2021.pdf",
+          "sha256": "ecbcf9c843e43e07092fdb818f07a15f0afbb40ba8cf35130a93552bfe2882b8",
+          "bytes": 996014,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Guo2022": {
+      "files": [
+        {
+          "filename": "Guo2022__Guo2022.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Guo2022__Guo2022.pdf",
+          "sha256": "0f86feda2d5ad87c6708ef466a67d5902f068b9cf698a3872690406e1ee9d329",
+          "bytes": 7104846,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Gvozdiovas2023": {
+      "files": [
+        {
+          "filename": "Gvozdiovas2023__Gvozdiovas2023.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Gvozdiovas2023__Gvozdiovas2023.pdf",
+          "sha256": "e0235b8446539491419e7da2977fe80c05bbfa7af7f7bb5c6be9e9de3144cdb2",
+          "bytes": 1152989,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Gvozdiovas2026": {
+      "files": [
+        {
+          "filename": "Gvozdiovas2026__2026a_In_situ_magnetic-field_stabilization.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Gvozdiovas2026__2026a_In_situ_magnetic-field_stabilization.pdf",
+          "sha256": "687a2fcc337a1f554cec11775bcfa34bb96dee898e0e9081f81176a4adfd5080",
+          "bytes": 882816,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Huckans2009a": {
+      "files": [
+        {
+          "filename": "Huckans2009a__Huckans2009a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Huckans2009a__Huckans2009a.pdf",
+          "sha256": "92cdb5b5146184751f5ec2381825d0b717d344b3c05140eda6bdcfcd713b2dfe",
+          "bytes": 1714927,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Hurst2016": {
+      "files": [
+        {
+          "filename": "Hurst2016__Hurst2016.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Hurst2016__Hurst2016.pdf",
+          "sha256": "b9f93c2afa2e22e030fe8e41a2416f38e1aa70e5060cecfa5a3bbf5c1df2bac4",
+          "bytes": 2360576,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Hurst2017": {
+      "files": [
+        {
+          "filename": "Hurst2017__Hurst2017.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Hurst2017__Hurst2017.pdf",
+          "sha256": "55d52430d94d2f6f2cf725fbc6d26b769f92e1e7ca5dfdfcdb400dd9c77d1894",
+          "bytes": 520117,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Hurst2019": {
+      "files": [
+        {
+          "filename": "Hurst2019__Hurst2019.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Hurst2019__Hurst2019.pdf",
+          "sha256": "ede6b00bcac95e8593e24cfb3e46ffc026e1fab76132bf3ba25b1e2f71ff8b59",
+          "bytes": 482648,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Hurst2020": {
+      "files": [
+        {
+          "filename": "Hurst2020__Hurst2020.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Hurst2020__Hurst2020.pdf",
+          "sha256": "67f34e9e32c880a129b0d95bca93260e7c35fee49d78b44750a7652da87c4e45",
+          "bytes": 1334119,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Hurst2025": {
+      "files": [
+        {
+          "filename": "Hurst2025__Hurst2025.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Hurst2025__Hurst2025.pdf",
+          "sha256": "4b6389f6cffa919a363968f0bbac27cd6d483ab732ce7ed0d1edc4b39726ba4a",
+          "bytes": 1276201,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Jimenez-Garcia2010": {
+      "files": [
+        {
+          "filename": "Jimenez-Garcia2010__Jimenez-Garcia2010.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Jimenez-Garcia2010__Jimenez-Garcia2010.pdf",
+          "sha256": "fc488190c58b557dfecd57a47b7f7542db92f60fedcf72db8a8245a6e3c5d5b6",
+          "bytes": 654893,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Jimenez-Garcia2012": {
+      "files": [
+        {
+          "filename": "Jimenez-Garcia2012__Jimenez-Garcia2012.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Jimenez-Garcia2012__Jimenez-Garcia2012.pdf",
+          "sha256": "9bf56399211105ef164ec5942bde5ca21eaaa9434d81c1a797de205f98ba6e0e",
+          "bytes": 878597,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Jimenez-Garcia2013": {
+      "files": [
+        {
+          "filename": "Jimenez-Garcia2013__Jimenez-Garcia2013.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Jimenez-Garcia2013__Jimenez-Garcia2013.pdf",
+          "sha256": "44fcef6d5e5b224fb187b4963d565289f2f9375e0a0724f7d1cdae11290063e3",
+          "bytes": 2720826,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Jimenez-Garcia2015": {
+      "files": [
+        {
+          "filename": "Jimenez-Garcia2015__Jimenez-Garcia2015.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Jimenez-Garcia2015__Jimenez-Garcia2015.pdf",
+          "sha256": "45423863893f6bc3d2127f7b533dc2dfd8ea4e3dc486ed1ff036e9e2fb5f5416",
+          "bytes": 656129,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Juzeliunas2011": {
+      "files": [
+        {
+          "filename": "Juzeliunas2011__Juzeliunas2011.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Juzeliunas2011__Juzeliunas2011.pdf",
+          "sha256": "66dfcbff5c34474806b3c94021f7fdf33de2435b7ff6d7f231586754df1f0661",
+          "bytes": 564479,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Juzeliunas2011a": {
+      "files": [
+        {
+          "filename": "Juzeliunas2011a__Juzeliunas2011a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Juzeliunas2011a__Juzeliunas2011a.pdf",
+          "sha256": "e4c0eeec014443cbf1eb55aa847a44c4658706d79487971c633fcc22b62ff454",
+          "bytes": 1081635,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Juzeliunas2012": {
+      "files": [
+        {
+          "filename": "Juzeliunas2012__Juzeliunas2012.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Juzeliunas2012__Juzeliunas2012.pdf",
+          "sha256": "7b61865e820232a133f2a53181d60083b07c5f58d006da76b2fbcdfb8e92c5e0",
+          "bytes": 741093,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Juzeliunas2012a": {
+      "files": [
+        {
+          "filename": "Juzeliunas2012a__Juzeliunas2012a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Juzeliunas2012a__Juzeliunas2012a.pdf",
+          "sha256": "4d74dd22afc923fc3e99582bafc2a51460b19f20a5332be0f4c8c265d481d0c0",
+          "bytes": 621261,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Kellogg2002": {
+      "files": [
+        {
+          "filename": "Kellogg2002__Kellogg2002.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Kellogg2002__Kellogg2002.pdf",
+          "sha256": "cc8b495dd3cca29c53cf7db4d857cf3af19e080bd33517bf4fe5e8aef0aa3252",
+          "bytes": 203522,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "LeBlanc2012": {
+      "files": [
+        {
+          "filename": "LeBlanc2012__LeBlanc2012.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/LeBlanc2012__LeBlanc2012.pdf",
+          "sha256": "ff0527980f3696ab0f17483b10e07278f7c07c5e640874873fd782707dbd0de9",
+          "bytes": 705270,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "LeBlanc2013": {
+      "files": [
+        {
+          "filename": "LeBlanc2013__LeBlanc2013.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/LeBlanc2013__LeBlanc2013.pdf",
+          "sha256": "6f95ff99e008119708fb580b4edca225dcda102706e1442b54058bdbbb4e8c11",
+          "bytes": 793298,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "LeBlanc2015": {
+      "files": [
+        {
+          "filename": "LeBlanc2015__LeBlanc2015.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/LeBlanc2015__LeBlanc2015.pdf",
+          "sha256": "3eca6527bd705c673cd6c3d87d3b2ba2ea2d8f87c6256c3b98c706177a8f5bbc",
+          "bytes": 979745,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Liang2021": {
+      "files": [
+        {
+          "filename": "Liang2021__Liang2021.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Liang2021__Liang2021.pdf",
+          "sha256": "85df083c975cb470e12cc5673db42cd1a4bb5efd380dca9c9a86645b2f90b549",
+          "bytes": 2071547,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lilly2003": {
+      "files": [
+        {
+          "filename": "Lilly2003__Lilly2003.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lilly2003__Lilly2003.pdf",
+          "sha256": "03c79d5a113c32c4177c9bd79d647131c4ef2777c74536f9d6ad9d54fb518875",
+          "bytes": 225412,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lin2009": {
+      "files": [
+        {
+          "filename": "Lin2009__Lin2009.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lin2009__Lin2009.pdf",
+          "sha256": "8aee2836c3cfbb74e6addce6ffc447fcfbd47b58a1350f8322e13dbcaac2ea7f",
+          "bytes": 318048,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lin2009a": {
+      "files": [
+        {
+          "filename": "Lin2009a__Lin2009a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lin2009a__Lin2009a.pdf",
+          "sha256": "dcb1e9655819501b84deef387cd16b4cb2a19fe204aedd911f3496d5155d1be6",
+          "bytes": 493021,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lin2009b": {
+      "files": [
+        {
+          "filename": "Lin2009b__Lin2009b.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lin2009b__Lin2009b.pdf",
+          "sha256": "86c05da6fd8f3e8950a049276f40750941865ec38ddd90aa4a4ac6c530259be1",
+          "bytes": 1559483,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lin2011": {
+      "files": [
+        {
+          "filename": "Lin2011__Lin2011.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lin2011__Lin2011.pdf",
+          "sha256": "758f027193c906bdcaf80ef3f796f98ae78f440e6906e052198f7f67d55a85ca",
+          "bytes": 483995,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lin2011a": {
+      "files": [
+        {
+          "filename": "Lin2011a__Lin2011a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lin2011a__Lin2011a.pdf",
+          "sha256": "05af1d0f12af91c8a524444a7ebc8869a041731dbc83ee1044252edd2efe49d6",
+          "bytes": 440771,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lin2016": {
+      "files": [
+        {
+          "filename": "Lin2016__Lin2016.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lin2016__Lin2016.pdf",
+          "sha256": "9b3f0501d0e795e64cc34d0778ac5012c62fa5573b4099b02bb64056f6a039bf",
+          "bytes": 648531,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lu2016": {
+      "files": [
+        {
+          "filename": "Lu2016__Lu2016.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lu2016__Lu2016.pdf",
+          "sha256": "73b40aef283521d0ff4a8d9c6ce47a95066021aaf2db2ed91ff036412a17b61e",
+          "bytes": 974230,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lu2022": {
+      "files": [
+        {
+          "filename": "Lu2022__Lu2022.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lu2022__Lu2022.pdf",
+          "sha256": "bcdefff381e758e5a3d946192c14ace1b8b3c8a256de576fcc63f35479630834",
+          "bytes": 1121442,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lundblad2008": {
+      "files": [
+        {
+          "filename": "Lundblad2008__Lundblad2008.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lundblad2008__Lundblad2008.pdf",
+          "sha256": "909e632b5ef6466adf877e6b4953125538d1385415e5aef60851a44ba214f9d4",
+          "bytes": 882359,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Lundblad2009a": {
+      "files": [
+        {
+          "filename": "Lundblad2009a__Lundblad2009a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Lundblad2009a__Lundblad2009a.pdf",
+          "sha256": "aaa0a1708da3dca92ba7052e188470430e5212ada4e670dba22a1da1da9811ec",
+          "bytes": 466908,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Makogon2012": {
+      "files": [
+        {
+          "filename": "Makogon2012__Makogon2012.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Makogon2012__Makogon2012.pdf",
+          "sha256": "0ed2baef4cccdba5ec00ae5dfdd07656bddfe5709e5f01b19ab079cfc0cf60d6",
+          "bytes": 408453,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Mithun2022": {
+      "files": [
+        {
+          "filename": "Mithun2022__Mithun2022.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Mithun2022__Mithun2022.pdf",
+          "sha256": "e09f46944c0e2e0d70f7af2159a87fbf09babec62201660d030a44d4159e8c5f",
+          "bytes": 1870819,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Mithun2024": {
+      "files": [
+        {
+          "filename": "Mithun2024__Mithun2024.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Mithun2024__Mithun2024.pdf",
+          "sha256": "e8f1949772a19e5604640271b5d5694ca10baeb3950168b38f1c0f80d539b009",
+          "bytes": 1637472,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Perry2021": {
+      "files": [
+        {
+          "filename": "Perry2021__Perry2021.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Perry2021__Perry2021.pdf",
+          "sha256": "80f665858cb7317b9ccc8fa5b35f830eb671623f490f1d697365cd50bd3a132c",
+          "bytes": 3180442,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Phillips2011": {
+      "files": [
+        {
+          "filename": "Phillips2011__Phillips2011.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Phillips2011__Phillips2011.pdf",
+          "sha256": "fb43f8e1d4e07f6482a25b4b64af6f6bacdbe5817431d5603f6ac44927d52d8d",
+          "bytes": 364739,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Pineiro2019": {
+      "files": [
+        {
+          "filename": "Pineiro2019__Pineiro2019.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Pineiro2019__Pineiro2019.pdf",
+          "sha256": "6a92314410c6ed331df7494abc87ce9903eebbd2c46edb9462408ea89718393e",
+          "bytes": 994713,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Pixley2016": {
+      "files": [
+        {
+          "filename": "Pixley2016__Pixley2016.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Pixley2016__Pixley2016.pdf",
+          "sha256": "4c1676a123938efda83e3f945cca42cd6e7b72b357fbc8e1b9934d0b5a83958f",
+          "bytes": 464153,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Pixley2017": {
+      "files": [
+        {
+          "filename": "Pixley2017__Pixley2017.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Pixley2017__Pixley2017.pdf",
+          "sha256": "b6a8cc5801933549a736fb411b0f63d9e17047fa951dc0681cea0b0ba1ee522e",
+          "bytes": 1398128,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Price2016": {
+      "files": [
+        {
+          "filename": "Price2016__Price2016.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Price2016__Price2016.pdf",
+          "sha256": "4f93a77262c446ea72e32af2c716bcd47688d746e1296ee7ce877f0c76849867",
+          "bytes": 1513176,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Putra2014": {
+      "files": [
+        {
+          "filename": "Putra2014__Putra2014.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Putra2014__Putra2014.pdf",
+          "sha256": "1a36b65cc1d54676320fb5e8f28db78dff8a9daeb1d852237863b9562f29520d",
+          "bytes": 1024599,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Putra2020": {
+      "files": [
+        {
+          "filename": "Putra2020__Putra2020.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Putra2020__Putra2020.pdf",
+          "sha256": "ac4d11612d72123706d027dae2d42f82449268041ed1f69df6f129c93ceafae7",
+          "bytes": 634511,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Radic2011": {
+      "files": [
+        {
+          "filename": "Radic2011__Radic2011.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Radic2011__Radic2011.pdf",
+          "sha256": "309857f579ce3c15edf140eb62129b7638d9593a31da59097bdb1b34f5b1b008",
+          "bytes": 1177151,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Reid2022": {
+      "files": [
+        {
+          "filename": "Reid2022__Reid2022.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Reid2022__Reid2022.pdf",
+          "sha256": "cc3d4ab0384bc93255dfcb7f6ec993d77b4f9b6bc21524d64358e08cba290854",
+          "bytes": 751400,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Salces-Carcoba2018": {
+      "files": [
+        {
+          "filename": "Salces-Carcoba2018__Salces-Carcoba2018.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Salces-Carcoba2018__Salces-Carcoba2018.pdf",
+          "sha256": "c41c409f36195e6a5bda3bd01b517d44e261c927d94860bddbe645f9617120de",
+          "bytes": 1055543,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Sau2011": {
+      "files": [
+        {
+          "filename": "Sau2011__Sau2011.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Sau2011__Sau2011.pdf",
+          "sha256": "e22286cacbf6b1a52353488fabacb80656ab58189c606be9177660d6321e48a4",
+          "bytes": 1527147,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Seroka2019": {
+      "files": [
+        {
+          "filename": "Seroka2019__Seroka2019.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Seroka2019__Seroka2019.pdf",
+          "sha256": "04861978220e1bb6e39ac6dc0ae3a274a2d9950c8debbfd74138e2612065e2b1",
+          "bytes": 919766,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Setiawan2015": {
+      "files": [
+        {
+          "filename": "Setiawan2015__Setiawan2015.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Setiawan2015__Setiawan2015.pdf",
+          "sha256": "8230d45c720ac56786faa6dd3f739eb81be688a54bd399ed437d4661ed13197b",
+          "bytes": 1517008,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Sousa2026": {
+      "files": [
+        {
+          "filename": "Sousa2026__Sousa2026.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Sousa2026__Sousa2026.pdf",
+          "sha256": "9e789e2a3665d6ad8479fd1b66b975b81fce61083e01a3feeeeba7fdf21fb400",
+          "bytes": 6404172,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2000": {
+      "files": [
+        {
+          "filename": "Spielman2000__Spielman2000.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2000__Spielman2000.pdf",
+          "sha256": "ffdca3ad3c530ab48eae4e6f0c6cfb89a585e98a4324f5a186932c6dd6980937",
+          "bytes": 68092,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2001": {
+      "files": [
+        {
+          "filename": "Spielman2001__Spielman2001.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2001__Spielman2001.pdf",
+          "sha256": "45d326cc3cb7464876f72e2f942d4df4b55af7e7c65f87068b814ea2e1873cd3",
+          "bytes": 293144,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2004": {
+      "files": [
+        {
+          "filename": "Spielman2004__Spielman2004.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2004__Spielman2004.pdf",
+          "sha256": "26c99329f09190dd281b4fdee61c19b7fc0188e1ed70a048a277fc6ec878d155",
+          "bytes": 5517467,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2004a": {
+      "files": [
+        {
+          "filename": "Spielman2004a__Spielman2004a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2004a__Spielman2004a.pdf",
+          "sha256": "6d66b20bc2e246ccadde0bb78bec2c1662e72f1fd175629fbae015f6a252c84d",
+          "bytes": 54325,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2005": {
+      "files": [
+        {
+          "filename": "Spielman2005__Spielman2005.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2005__Spielman2005.pdf",
+          "sha256": "917faa69a61879810bf92c5d928323d6d52ddcf9e272f1283ec1e0086517c719",
+          "bytes": 165348,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2006": {
+      "files": [
+        {
+          "filename": "Spielman2006__Spielman2006.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2006__Spielman2006.pdf",
+          "sha256": "3867a7998ed022d268f0ffd964a658f998245de5a291170dd0ba60bc87155203",
+          "bytes": 368850,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2007": {
+      "files": [
+        {
+          "filename": "Spielman2007__Spielman2007.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2007__Spielman2007.pdf",
+          "sha256": "d56698f1bf22f84c9f8f77fb20809ecc9e3ea910fc84bd824cf3f70af0d7c131",
+          "bytes": 727179,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2008": {
+      "files": [
+        {
+          "filename": "Spielman2008__Spielman2008.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2008__Spielman2008.pdf",
+          "sha256": "aa3425cf9872ceecec65a2cfde2bc591de6395265499ebad129b254ce7cc27f1",
+          "bytes": 298073,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2009": {
+      "files": [
+        {
+          "filename": "Spielman2009__Spielman2009.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2009__Spielman2009.pdf",
+          "sha256": "532d8e0e569c4226ada7511c9d1ba702e2ac109505e471b3c076324d78785dcb",
+          "bytes": 287498,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2011": {
+      "files": [
+        {
+          "filename": "Spielman2011__Spielman2011.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2011__Spielman2011.pdf",
+          "sha256": "c376ab82839e938f0b72b15550fa2949695e75fb1f3e1bfe4394e795be1ae71f",
+          "bytes": 277569,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2011a": {
+      "files": [
+        {
+          "filename": "Spielman2011a__Spielman2011a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2011a__Spielman2011a.pdf",
+          "sha256": "7be851af2da704049181c2d02c96ba3591535a21838656a89549c6aa3e3f1d17",
+          "bytes": 1202681,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2013": {
+      "files": [
+        {
+          "filename": "Spielman2013__Spielman2013.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2013__Spielman2013.pdf",
+          "sha256": "a9cb639ad8b1ced97170e7e51515e6e7041b84649f111ea440244ac5ddd7869e",
+          "bytes": 1051508,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2015": {
+      "files": [
+        {
+          "filename": "Spielman2015__Spielman2015.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2015__Spielman2015.pdf",
+          "sha256": "3039375606e77081eef963903462babf12bf4c34d03d77dfc7203fa29ffd622f",
+          "bytes": 323014,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Spielman2017": {
+      "files": [
+        {
+          "filename": "Spielman2017__Spielman2017.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Spielman2017__Spielman2017.pdf",
+          "sha256": "2e2f277adb4c7c4442fa48356c8bb9b5be5324e2317ead3e5051381c42f22acf",
+          "bytes": 221237,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Stuhl2015": {
+      "files": [
+        {
+          "filename": "Stuhl2015__Stuhl2015.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Stuhl2015__Stuhl2015.pdf",
+          "sha256": "5c39b1b2854612438230d4142dbca00ec9dc41f6985b96f2a627525a49c30e16",
+          "bytes": 3715898,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Su2015": {
+      "files": [
+        {
+          "filename": "Su2015__Su2015.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Su2015__Su2015.pdf",
+          "sha256": "e97171a0b6c4217702f934ace9dbbb3b2f7a475985eddeb3cb561c2d66b5a0e3",
+          "bytes": 1555959,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Sugawa2018": {
+      "files": [
+        {
+          "filename": "Sugawa2018__Sugawa2018.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Sugawa2018__Sugawa2018.pdf",
+          "sha256": "8932dca0d0a3b023647949972225255f9483cbbb807c21ad6967dc4412068ffd",
+          "bytes": 2690700,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Sugawa2021": {
+      "files": [
+        {
+          "filename": "Sugawa2021__Sugawa2021.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Sugawa2021__Sugawa2021.pdf",
+          "sha256": "ee225ab60e1e3d4a600aa665408771326ed34ed7b5b103a0015deb1886551fcf",
+          "bytes": 2578329,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Tao2023": {
+      "files": [
+        {
+          "filename": "Tao2023__Tao2023.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Tao2023__Tao2023.pdf",
+          "sha256": "a6b31274eff8015afbf013a5e7601bcca2f85a8b8f6d64845dc8308bd974b42f",
+          "bytes": 498504,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Tao2026": {
+      "files": [
+        {
+          "filename": "Tao2026__Tao2026.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Tao2026__Tao2026.pdf",
+          "sha256": "4938559c2e2dd6e3126fdf39cb8347505cb912a27b482d7b7711c82ecad3b707",
+          "bytes": 572443,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Trypogeorgos2018": {
+      "files": [
+        {
+          "filename": "Trypogeorgos2018__Trypogeorgos2018.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Trypogeorgos2018__Trypogeorgos2018.pdf",
+          "sha256": "a60eb27623eb6016e0789fe534b36e6cf4090132a343a92cf4153a9bbe6a837b",
+          "bytes": 744689,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Trypogeorgos2018a": {
+      "files": [
+        {
+          "filename": "Trypogeorgos2018a__Trypogeorgos2018a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Trypogeorgos2018a__Trypogeorgos2018a.pdf",
+          "sha256": "cd02fbb12ca818b488e3d6cce55ee7c513f450f4c235e815e904eedf2dd116a1",
+          "bytes": 1598489,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Valdes-Curiel2017": {
+      "files": [
+        {
+          "filename": "Valdes-Curiel2017__Valdes-Curiel2017.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Valdes-Curiel2017__Valdes-Curiel2017.pdf",
+          "sha256": "4d3ef4760a9a79193569c810fbacc87d28b225a4ae69814e216c71eca0d9f91e",
+          "bytes": 1664487,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Valdes-Curiel2021": {
+      "files": [
+        {
+          "filename": "Valdes-Curiel2021__Valdes-Curiel2021.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Valdes-Curiel2021__Valdes-Curiel2021.pdf",
+          "sha256": "a46a743f60d1b1f4832a3234945f4571f138ff73a77653da2be9c11a0e625dcb",
+          "bytes": 2846166,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Williams2012": {
+      "files": [
+        {
+          "filename": "Williams2012__Williams2012.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Williams2012__Williams2012.pdf",
+          "sha256": "17b9fe5d25e83d5046a2ab16729c1899b553d5307c21926058e8fc90a65e1c3d",
+          "bytes": 1436464,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Williams2013": {
+      "files": [
+        {
+          "filename": "Williams2013__Williams2013.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Williams2013__Williams2013.pdf",
+          "sha256": "e7b5f37bd29f50d123482c295d47327c9c5cd0badb506027a5f87f6982a3dbe9",
+          "bytes": 434191,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Yamaguchi2023": {
+      "files": [
+        {
+          "filename": "Yamaguchi2023__Yamaguchi2023.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Yamaguchi2023__Yamaguchi2023.pdf",
+          "sha256": "5808444524c160bc37c3e5ac9f25944c1fcf698a11c5fe9b7fb8296ae82ec263",
+          "bytes": 1215873,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Yamamoto2017": {
+      "files": [
+        {
+          "filename": "Yamamoto2017__Yamamoto2017.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Yamamoto2017__Yamamoto2017.pdf",
+          "sha256": "09951b3c38b5b4953c8b4dd1452b8c539d90a4948e56d5ac5ab38b2225d5d0cc",
+          "bytes": 515623,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Young2021a": {
+      "files": [
+        {
+          "filename": "Young2021a__Young2021a.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Young2021a__Young2021a.pdf",
+          "sha256": "5bef2b250975c1bc15913d5f602ab0e85dc5f0a8fbced373913e41befa450a83",
+          "bytes": 806073,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Yue2020": {
+      "files": [
+        {
+          "filename": "Yue2020__Yue2020.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Yue2020__Yue2020.pdf",
+          "sha256": "ac2eaf6503dcdb49f12152464c090222661c03ebd061258485caddd6996eb14a",
+          "bytes": 1527126,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Zhao2011": {
+      "files": [
+        {
+          "filename": "Zhao2011__Zhao2011.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Zhao2011__Zhao2011.pdf",
+          "sha256": "f35decf44455434739b428b92121abe12c1c78d64428974527bf24ea086b320f",
+          "bytes": 517379,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Zhao2023": {
+      "files": [
+        {
+          "filename": "Zhao2023__Zhao2023.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Zhao2023__Zhao2023.pdf",
+          "sha256": "55b0e0dba57f8dea7755b8f8c9491815e0f6122914e575853ecdc027b80ef047",
+          "bytes": 5175228,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Zhao2025": {
+      "files": [
+        {
+          "filename": "Zhao2025__Zhao2025.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Zhao2025__Zhao2025.pdf",
+          "sha256": "74cb3d18b19f88c648eabfcb12b25531e9bc442573870331f1db70675018c506",
+          "bytes": 783920,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Altman2021": {
+      "files": [
+        {
+          "filename": "Altman2021__2021o_Quantum_Simulators_Architectures_and_Opportunities.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Altman2021__2021o_Quantum_Simulators_Architectures_and_Opportunities.pdf",
+          "sha256": "2d3c552781aa34cd7216923d5a090a249b8d387e6a136820e70e47baebe9d78c",
+          "bytes": 377714,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    },
+    "Williams2012a": {
+      "files": [
+        {
+          "filename": "Williams2012a__2012a_Controlling_Atomic_Interactions_with_Light.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/published-archive-2026-11-27/Williams2012a__2012a_Controlling_Atomic_Interactions_with_Light.pdf",
+          "sha256": "7106e285fd0de6170a9cd284bc36d81c420684180d7a463ab478be54be09df77",
+          "bytes": 422127,
+          "release": "published-archive-2026-11-27"
+        }
+      ]
+    }
+  }
+}
