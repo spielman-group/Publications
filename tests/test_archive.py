@@ -19,19 +19,19 @@ class ArchiveTests(unittest.TestCase):
  def run_upload(self, draft=False, conflict=False, bad_download=False):
   with tempfile.TemporaryDirectory() as td:
    d=Path(td);p=d/'paper.pdf';p.write_bytes(b'%PDF-test');h=hashlib.sha256(p.read_bytes()).hexdigest()
-   row={'name':'Key__paper.pdf','size':len(p.read_bytes()),'digest':'sha256:'+('bad' if conflict else h),'browser_download_url':'https://example.test/final.pdf'}
+   row={'name':'paper.pdf','size':len(p.read_bytes()),'digest':'sha256:'+('bad' if conflict else h),'browser_download_url':'https://example.test/final.pdf'}
    early=dict(row,browser_download_url='https://example.test/temporary.pdf')
    calls=[]
    def gh(*args):
     calls.append(args)
-    if args[0]=='api':return json.dumps([[{'id':123,'tag_name':'paper-Key-v1','draft':draft}]])
+    if args[0]=='api':return json.dumps([[{'id':123,'tag_name':'papers','draft':draft}]])
     return ''
    with patch.object(u,'gh',gh),patch.object(u,'assets',side_effect=([early],[row]) if draft else [[row]]),patch.object(u,'urlopen',return_value=io.BytesIO(b'wrong' if bad_download else p.read_bytes())) as download:
     if conflict or bad_download:
-     with self.assertRaises(ValueError):u.upload(p,'Key','paper-Key-v1','Key',d/'catalog.json')
+     with self.assertRaises(ValueError):u.upload(p,'Key','papers','Key',d/'catalog.json')
      self.assertFalse((d/'catalog.json').exists())
     else:
-     result=u.upload(p,'Key','paper-Key-v1','Key',d/'catalog.json');self.assertEqual(result['sha256'],h)
+     result=u.upload(p,'Key','papers','Key',d/'catalog.json');self.assertEqual(result['sha256'],h)
      self.assertEqual(download.call_args.args[0],row['browser_download_url']);self.assertFalse(any('upload' in c for c in calls))
  def test_idempotent_reuse(self):self.run_upload()
  def test_draft_url_refreshed(self):self.run_upload(draft=True)

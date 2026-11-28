@@ -2,7 +2,7 @@
 """Upload an authorized, verified published PDF using GitHub CLI; verify public bytes.
 No credentials are read by this script: gh manages authentication for API operations.
 """
-import argparse,hashlib,json,re,subprocess,tempfile
+import argparse,hashlib,json,re,subprocess,tempfile,unicodedata
 from pathlib import Path
 from urllib.request import urlopen
 from urllib.parse import quote
@@ -18,11 +18,14 @@ def sha(path):
 def assets(release_id):
     pages=json.loads(gh('api',f'repos/{REPO}/releases/{release_id}/assets?per_page=100','--paginate','--slurp'))
     return [a for page in pages for a in page]
-def upload(pdf,key,tag,title,manifest):
+def upload(pdf,key,tag,title,manifest,name=None):
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]*',key):raise ValueError('Invalid citation key')
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]*',tag):raise ValueError('Invalid release tag')
     if not pdf.is_file() or pdf.read_bytes()[:5]!=b'%PDF-':raise ValueError('Expected an existing PDF')
-    name=key+'__'+re.sub(r'[^A-Za-z0-9._-]','_',pdf.name)
+    name=name or pdf.name
+    if Path(name).name!=name or not name.lower().endswith('.pdf'):raise ValueError('Expected a PDF basename')
+    name=re.sub(r'[^A-Za-z0-9._-]','_',unicodedata.normalize('NFKD',name).encode('ascii','ignore').decode())
+    name=re.sub('_+','_',name)
     digest=sha(pdf)
     # Listing avoids treating authentication/network failures as missing releases.
     pages=json.loads(gh('api',f'repos/{REPO}/releases?per_page=100','--paginate','--slurp'))
@@ -34,11 +37,11 @@ def upload(pdf,key,tag,title,manifest):
     current=next((a for a in assets(release['id']) if a['name']==name),None)
     if current:
         if current['size']!=pdf.stat().st_size or current.get('digest')!='sha256:'+digest:
-            raise ValueError('Existing asset differs; use a new version tag. Never clobber downloads.')
+            raise ValueError('Existing asset differs; stop and resolve the discrepancy. Never clobber a published paper.')
     else:
         with tempfile.TemporaryDirectory() as td:
             staged=Path(td)/name
-            # Preserve source filenames and files; only the temporary upload has the stable key prefix.
+            # Keep the source untouched; the temporary name uses the chosen descriptive filename.
             staged.symlink_to(pdf.resolve())
             gh('release','upload',tag,staged,'--repo',REPO)
         current=next(a for a in assets(release['id']) if a['name']==name)
@@ -54,13 +57,13 @@ def upload(pdf,key,tag,title,manifest):
     data=json.loads(manifest.read_text()) if manifest.exists() else {'schema_version':1,'repository':REPO,'papers':{}}
     row={'filename':name,'url':url,'sha256':digest,'bytes':size,'release':tag}
     paper=data['papers'].setdefault(key,{'files':[]})
-    paper['files']=[f for f in paper['files'] if f['url']!=url]+[row]
+    paper['files']=[f for f in paper['files'] if f['url']!=url and f['sha256']!=digest]+[row]
     temp=manifest.with_suffix('.json.tmp');temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n');temp.replace(manifest)
     return row
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--pdf',type=Path,required=True);p.add_argument('--key',required=True)
-    p.add_argument('--tag');p.add_argument('--title');p.add_argument('--publish',action='store_true',help='Perform the already-authorized public upload')
+    p.add_argument('--tag',default='papers');p.add_argument('--title',default='Papers');p.add_argument('--name',help='Existing descriptive BibDesk filename; spaces become underscores');p.add_argument('--publish',action='store_true',help='Perform the already-authorized public upload')
     p.add_argument('--manifest',type=Path,default=Path(__file__).resolve().parents[1]/'catalog.json')
     a=p.parse_args()
     if not a.publish:p.error('Read the workflow and pass --publish only for an authorized upload.')
-    print(json.dumps(upload(a.pdf,a.key,a.tag or 'paper-'+a.key+'-v1',a.title or a.key,a.manifest)))
+    print(json.dumps(upload(a.pdf,a.key,a.tag,a.title,a.manifest,a.name)))
