@@ -1420,6 +1420,332 @@
           "release": "papers"
         }
       ]
+    },
+    "Geng2026Thesis": {
+      "files": [
+        {
+          "filename": "2026a_Ripples-on-a-Quantum-Interface.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2026a_Ripples-on-a-Quantum-Interface.pdf",
+          "sha256": "3a8cc9e2602359b9b550ebd218bbfc4ac7b992235ca2ef7b93695579a66dfeca",
+          "bytes": 30142758,
+          "release": "papers"
+        }
+      ],
+      "title": "Ripples on a Quantum Interface",
+      "kind": "thesis",
+      "author": "Yanda Geng",
+      "year": 2026
+    },
+    "Sousa2025": {
+      "files": [
+        {
+          "filename": "2025a_Master-equation-formulations-for-continuous-feedback.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2025a_Master-equation-formulations-for-continuous-feedback.pdf",
+          "sha256": "f7eb77a5a982635fd8448934775ce2f4fdc27f5aafffa4196e009855ab4c637a",
+          "bytes": 20521889,
+          "release": "papers"
+        }
+      ],
+      "title": "Master equation formulations for continuous feedback in quantum systems",
+      "kind": "thesis",
+      "author": "Guilherme de Sousa",
+      "year": 2025
+    },
+    "Subhankar2024Thesis": {
+      "files": [
+        {
+          "filename": "2024_Subhankar_Engineering_optical_lattices_and_dual-species_optical_tweezer_arrays.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2024_Subhankar_Engineering_optical_lattices_and_dual-species_optical_tweezer_arrays.pdf",
+          "sha256": "cbe913b112fe9b2af2890b749f5285f0c7a100ee19d8881483ba625484909b52",
+          "bytes": 251795514,
+          "release": "papers"
+        }
+      ],
+      "title": "Engineering Optical Lattices for Ultracold Atoms with Spatial Features and Periodicity Below the Diffraction Limit and Dual-Species Optical Tweezer Arrays for Rubidium and Ytterbium for Rydberg-Interaction-Mediated Quantum Simulations",
+      "kind": "thesis",
+      "author": "Sarthak Subhankar",
+      "year": 2024
+    },
+    "Tao2024": {
+      "files": [
+        {
+          "filename": "2024_Tao_How_are_non-Hermitian_superfluids_special_theory_and_experiment.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2024_Tao_How_are_non-Hermitian_superfluids_special_theory_and_experiment.pdf",
+          "sha256": "86ddac3192a5055df8d4d8bf689613748b0cb439bd47778f0813e52004d0dad1",
+          "bytes": 22300236,
+          "release": "papers"
+        }
+      ],
+      "title": "How are non-Hermitian superfluids special? theory and experiment",
+      "kind": "thesis",
+      "author": "Junheng Tao",
+      "year": 2024
+    },
+    "Zhao2024": {
+      "files": [
+        {
+          "filename": "2024_Zhao_Turbulence_and_superfluidity_in_the_atomic_Bose-Einstein_condensate.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2024_Zhao_Turbulence_and_superfluidity_in_the_atomic_Bose-Einstein_condensate.pdf",
+          "sha256": "3fef7da2056eca81de1e2f2eab46ab132aa70f77e4d8fc1eb36fc82d79c1c6ae",
+          "bytes": 38977412,
+          "release": "papers"
+        }
+      ],
+      "title": "Turbulence and superfluidity in the atomic Bose-Einstein condensate",
+      "kind": "thesis",
+      "author": "Mingshu Zhao",
+      "year": 2024
+    },
+    "Reid2023": {
+      "files": [
+        {
+          "filename": "2023_Reid_Topology-from-Quantum-Dynamics.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2023_Reid_Topology-from-Quantum-Dynamics.pdf",
+          "sha256": "f42072eb253f70f0e329b9e0930aafa8d5e9507eeaa0b2b6bb11317930f79560",
+          "bytes": 22618366,
+          "release": "papers"
+        }
+      ],
+      "title": "Topology from Quantum Dynamics of Ultracold Atoms",
+      "kind": "thesis",
+      "author": "Graham Reid",
+      "year": 2023
+    },
+    "Guo2022a": {
+      "files": [
+        {
+          "filename": "2022a_On-Theoritical-Analysis-of-quantum-systems-physica.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2022a_On-Theoritical-Analysis-of-quantum-systems-physica.pdf",
+          "sha256": "4894b6cc7a560cfbd8d83260fea4bbe295a7394f6b39ac512605a4855ef31ca0",
+          "bytes": 20753542,
+          "release": "papers"
+        }
+      ],
+      "title": "On Theoretical Analyses of Quantum Systems: Physics and Machine Learning",
+      "kind": "thesis",
+      "author": "Shangjie Guo",
+      "year": 2022
+    },
+    "Banik2021": {
+      "files": [
+        {
+          "filename": "2021a_Analogue-Cosmology-Experiments-with-Sodium.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2021a_Analogue-Cosmology-Experiments-with-Sodium.pdf",
+          "sha256": "4be046c3653ac469953dfece5c5be237ab8960bcd8a2719aa68583adb716ecf3",
+          "bytes": 34214283,
+          "release": "papers"
+        }
+      ],
+      "title": "Analogue Cosmology Experiments with Sodium Bose-Einstein Condensates",
+      "kind": "thesis",
+      "author": "Swarnav Banik",
+      "year": 2021
+    },
+    "Gutierrez-Galan2021": {
+      "files": [
+        {
+          "filename": "2021a_Bose-Einstein-Condensates-for-Analogue-Cosmology.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2021a_Bose-Einstein-Condensates-for-Analogue-Cosmology.pdf",
+          "sha256": "65aeccf3d148bfdb56104d0e76e053ec6f8418d9d85c6ac7dde4de222db32bab",
+          "bytes": 65018731,
+          "release": "papers"
+        }
+      ],
+      "title": "Bose Einstein Condensates for Analogue Cosmology Experiments",
+      "kind": "thesis",
+      "author": "Monica Gutierrez Galan",
+      "year": 2021
+    },
+    "Yue2020a": {
+      "files": [
+        {
+          "filename": "2020o_Enhanced-transport-of-spin-orbit-coupled-Bose-gases.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2020o_Enhanced-transport-of-spin-orbit-coupled-Bose-gases.pdf",
+          "sha256": "6ae74e480a66ea797c2a5f981ce8d6f8c9f938aefb896d15f1f3b8794790644f",
+          "bytes": 9495260,
+          "release": "papers"
+        }
+      ],
+      "title": "Enhanced transport of spin-orbit-coupled Bose gases in disordered potentials",
+      "kind": "thesis",
+      "author": "Yuchen Yue",
+      "year": 2020
+    },
+    "Salces-Carcoba2020": {
+      "files": [
+        {
+          "filename": "2020a_MICROSCOPY-OF-ELONGATED-SUPERFLUIDS.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2020a_MICROSCOPY-OF-ELONGATED-SUPERFLUIDS.pdf",
+          "sha256": "aac3431a885de74551c7c29a38f4a9841502ea6b129b32f2e3cd6d30d0702d8d",
+          "bytes": 48047594,
+          "release": "papers"
+        }
+      ],
+      "title": "Microscopy of Elongated Superfluids",
+      "kind": "thesis",
+      "author": "Francisco Salces Cárcoba",
+      "year": 2020
+    },
+    "Curiel2019": {
+      "files": [
+        {
+          "filename": "2019a_Topological-dispersion-relations-in-spin-orbit-coupled.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2019a_Topological-dispersion-relations-in-spin-orbit-coupled.pdf",
+          "sha256": "2138b32bbe1953c38fff87f7f384a766d5b5b8fc96f754f274b53d04fe0a2547",
+          "bytes": 133386790,
+          "release": "papers"
+        }
+      ],
+      "title": "Topological dispersion relations in spin-orbit coupled Bose gases",
+      "kind": "thesis",
+      "author": "Ana Valdés Curiel",
+      "year": 2019
+    },
+    "Genkina2019a": {
+      "files": [
+        {
+          "filename": "2019a_MEASURING-TOPOLOGY-OF-BECS-IN-A-SYNTHETIC-DIMENSIONAL.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2019a_MEASURING-TOPOLOGY-OF-BECS-IN-A-SYNTHETIC-DIMENSIONAL.pdf",
+          "sha256": "f74e76f651094c4d84a4cee0ae9a0389bfcabafa6756ade9e834ea7b7217eaf5",
+          "bytes": 15190891,
+          "release": "papers"
+        }
+      ],
+      "title": "Measuring topology of BECs in a synthetic dimensional optical lattice",
+      "kind": "thesis",
+      "author": "Dina Genkina",
+      "year": 2019
+    },
+    "Putra2018": {
+      "files": [
+        {
+          "filename": "2018a_MAGNETIZED-PLANE-WAVE-AND-STRIPE-ORDERED-PHASES.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2018a_MAGNETIZED-PLANE-WAVE-AND-STRIPE-ORDERED-PHASES.pdf",
+          "sha256": "a2624c5045d137399cb46115ff9c5b204eff4095d4195692d63885bc127970ff",
+          "bytes": 11345492,
+          "release": "papers"
+        }
+      ],
+      "title": "Magnetized plane wave and stripe-ordered phases in spin-orbit-coupled Bose Gases",
+      "kind": "thesis",
+      "author": "Andika Putra",
+      "year": 2018
+    },
+    "Aycock2016": {
+      "files": [
+        {
+          "filename": "2016a_Topological-Excitations-in-an-Atomic-Bose-Gas.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2016a_Topological-Excitations-in-an-Atomic-Bose-Gas.pdf",
+          "sha256": "7914d6041f4245512bdbbf566fd427c260af5bdec8240ca0c32d8e7c2e49b546",
+          "bytes": 18487311,
+          "release": "papers"
+        }
+      ],
+      "title": "Topological Excitations in an Atomic Bose Gas and Sexual Harassment Reported by Undergraduate Physicists",
+      "kind": "thesis",
+      "author": "Lauren M. Aycock",
+      "year": 2016
+    },
+    "Price2015": {
+      "files": [
+        {
+          "filename": "2015_Price_Phase_Transitions_in_Engineered_Ultracold_Quantum_Systems.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2015_Price_Phase_Transitions_in_Engineered_Ultracold_Quantum_Systems.pdf",
+          "sha256": "bb6e1c3593f56904ac01c96bdfbd1c5b1763783fcd066ec2538693550cdec8ed",
+          "bytes": 22601483,
+          "release": "papers"
+        }
+      ],
+      "title": "Phase Transitions in Engineered Ultracold Quantum Systems",
+      "kind": "thesis",
+      "author": "Ryan M. Price",
+      "year": 2015
+    },
+    "Perry2015": {
+      "files": [
+        {
+          "filename": "2015_Perry_An_apparatus_for_light-less_artificial_gauge_fields_and_new_imaging_techniques.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2015_Perry_An_apparatus_for_light-less_artificial_gauge_fields_and_new_imaging_techniques.pdf",
+          "sha256": "b08c2ab941961f3199b9dc836c3c8eff5b0d0bc1798658d1b2a3d0aafef838c6",
+          "bytes": 27423231,
+          "release": "papers"
+        }
+      ],
+      "title": "An apparatus for light-less artificial gauge fields and new imaging techniques",
+      "kind": "thesis",
+      "author": "Abigail R. Perry",
+      "year": 2015
+    },
+    "Campbell2015": {
+      "files": [
+        {
+          "filename": "2015_Campbell_Engineered_potentials_in_ultracold_Bose-Einstein_condensates.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2015_Campbell_Engineered_potentials_in_ultracold_Bose-Einstein_condensates.pdf",
+          "sha256": "47cf3748787169a199d5ec6e3ef6aa7177cf45b1e7e080c1287047e094b2e140",
+          "bytes": 21757393,
+          "release": "papers"
+        }
+      ],
+      "title": "Engineered potentials in ultracold Bose-Einstein condensates",
+      "kind": "thesis",
+      "author": "Daniel L. Campbell",
+      "year": 2015
+    },
+    "Jimenez-Garcia2012Thesis": {
+      "files": [
+        {
+          "filename": "2012_Jimenez-Garcia_Artificial_Gauge_Fields_for_Ultracold_Neutral_Atoms.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2012_Jimenez-Garcia_Artificial_Gauge_Fields_for_Ultracold_Neutral_Atoms.pdf",
+          "sha256": "48731e2a607bb6450635aad9de49cea36370c32457fdef301a13814dfeddd721",
+          "bytes": 12271587,
+          "release": "papers"
+        }
+      ],
+      "title": "Artificial Gauge Fields for Ultracold Neutral Atoms",
+      "kind": "thesis",
+      "author": "Karina Jiménez-García",
+      "year": 2012
+    },
+    "Marshall2016": {
+      "files": [
+        {
+          "filename": "2016_Marshall_Partial-Transfer_Absorption_Imaging_of_87-Rb_Bose-Einstein_Condensates.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2016_Marshall_Partial-Transfer_Absorption_Imaging_of_87-Rb_Bose-Einstein_Condensates.pdf",
+          "sha256": "ab25dc885c12ba88c763ee3e8c6aec01656f5b7e42199059b06905ab4fee6e84",
+          "bytes": 2519894,
+          "release": "papers"
+        }
+      ],
+      "title": "Partial-Transfer Absorption Imaging of 87-Rb Bose-Einstein Condensates",
+      "kind": "thesis",
+      "author": "Erin E. Marshall",
+      "year": 2016
+    },
+    "US12670563B2": {
+      "files": [
+        {
+          "filename": "2026a_Image-recovery-apparatus-and-removing-aberrations.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2026a_Image-recovery-apparatus-and-removing-aberrations.pdf",
+          "sha256": "6e012148be30b77af14b229f953cc72b09bf2f2b7d874bb99b75eeb942d67d92",
+          "bytes": 4017034,
+          "release": "papers"
+        }
+      ],
+      "title": "Image recovery apparatus and removing aberrations in an acquired image from imperfect imaging optics",
+      "kind": "patent"
+    },
+    "DAmato2025Poster": {
+      "files": [
+        {
+          "filename": "2025_05_06_NIST2025_ECPP_Predicting_MOT_Temp_Final.pdf",
+          "url": "https://github.com/spielman-group/Publications/releases/download/papers/2025_05_06_NIST2025_ECPP_Predicting_MOT_Temp_Final.pdf",
+          "sha256": "1fd62368b1317e22081b9caa51cb597fd012e5f9ac4e908f2d30b9f132f62830",
+          "bytes": 1160954,
+          "release": "papers"
+        }
+      ],
+      "title": "Nondestructive Characterization of Cold Atomic Clouds with Machine Learning",
+      "kind": "poster"
     }
   }
 }
